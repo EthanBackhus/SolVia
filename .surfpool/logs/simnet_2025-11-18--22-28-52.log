@@ -1,0 +1,38 @@
+[2025-11-18--22-28-52 INFO actix_server::builder] starting 5 workers
+[2025-11-18--22-28-52 INFO actix_server::server] Tokio runtime found; starting in existing Tokio runtime
+[2025-11-18--22-28-52 INFO actix_server::server] starting service: "actix-web-service-127.0.0.1:18488", workers: 5, listening on: 127.0.0.1:18488
+[2025-11-18--22-28-52 INFO parity_ws] Listening for new connections on 127.0.0.1:8900.
+[2025-11-18--22-28-53 INFO txtx::svm::deploy_program] [Recovery Instructions] - An ephemeral authority account will be created and funded to write to the buffer account.
+[2025-11-18--22-28-53 INFO txtx::svm::deploy_program] [Recovery Instructions] - Please save the following information in case the deployment fails and the account needs to be recovered:
+[2025-11-18--22-28-53 INFO txtx::svm::deploy_program] [Recovery Instructions] - Ephemeral authority public key: 6j4CL8xDbUQav3aXfqZsBijTEwZBhnvMH3ssAWF4QbHt
+[2025-11-18--22-28-53 INFO txtx::svm::deploy_program] [Recovery Instructions] - Ephemeral authority secret key: [49, 101, 205, 69, 168, 208, 88, 167, 182, 105, 33, 15, 79, 114, 159, 36, 200, 137, 105, 51, 117, 31, 2, 47, 183, 4, 159, 62, 113, 233, 169, 78, 85, 16, 113, 12, 176, 39, 118, 223, 162, 26, 105, 221, 237, 120, 66, 209, 194, 184, 46, 91, 78, 230, 5, 149, 83, 172, 182, 231, 35, 153, 51, 227]
+[2025-11-18--22-28-53 INFO txtx::svm::deploy_program] Account Created - Ephemeral authority account created and funded to write to buffer
+[2025-11-18--22-28-53 INFO txtx::svm::deploy_program] [Recovery Instructions] - Creating program buffer account at pubkey 8kNAXv9B8eSrAvzp9ewGWtw1BtNmTawL3EkKr7b6Zvpg
+[2025-11-18--22-28-54 INFO txtx::svm::deploy_program] Account Created - Program buffer account created
+[2025-11-18--22-28-56 INFO txtx::svm::deploy_program] Buffer Ready - Writing to buffer account is complete
+[2025-11-18--22-28-57 INFO txtx::svm::deploy_program] Program Created - Program DDR17KNMbiT9pFnncgeyLeLz6UXSnbBrwvwxzUDwLrV6 has been deployed
+[2025-11-18--22-28-58 INFO txtx::svm::deploy_program] Complete - Ephemeral authority account closed and leftover funds returned to payer
+[2025-11-18--22-29-05 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:60224.
+[2025-11-18--22-29-21 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:59198.
+[2025-11-18--22-29-22 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:59202.
+[2025-11-18--22-31-31 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:40112.
+[2025-11-18--22-31-50 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:51674.
+[2025-11-18--22-31-51 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:51686.
+[2025-11-18--22-36-43 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:45932.
+[2025-11-18--22-37-13 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:39582.
+[2025-11-18--22-37-14 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:39584.
+[2025-11-18--22-39-19 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:59496.
+[2025-11-18--22-39-43 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:60334.
+[2025-11-18--22-39-44 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:60348.
+[2025-11-18--22-41-34 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:58964.
+[2025-11-18--22-41-59 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:42702.
+[2025-11-18--22-42-00 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:42714.
+[2025-11-18--22-44-04 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:48058.
+[2025-11-18--22-44-27 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:43286.
+[2025-11-18--22-44-30 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:43296.
+[2025-11-18--22-49-32 INFO actix_server::worker] shutting down idle worker
+[2025-11-18--22-49-32 INFO actix_server::worker] shutting down idle worker
+[2025-11-18--22-49-32 INFO actix_server::accept] accept thread stopped
+[2025-11-18--22-49-32 INFO actix_server::worker] shutting down idle worker
+[2025-11-18--22-49-32 INFO actix_server::worker] shutting down idle worker
+[2025-11-18--22-49-32 INFO actix_server::worker] shutting down idle worker

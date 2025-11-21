@@ -1,0 +1,14 @@
+[2025-11-14--16-06-33 INFO actix_server::builder] starting 5 workers
+[2025-11-14--16-06-33 INFO actix_server::server] Tokio runtime found; starting in existing Tokio runtime
+[2025-11-14--16-06-33 INFO actix_server::server] starting service: "actix-web-service-127.0.0.1:18488", workers: 5, listening on: 127.0.0.1:18488
+[2025-11-14--16-06-33 INFO parity_ws] Listening for new connections on 127.0.0.1:8900.
+[2025-11-14--16-06-33 INFO txtx::svm::deploy_program] [Recovery Instructions] - An ephemeral authority account will be created and funded to write to the buffer account.
+[2025-11-14--16-06-33 INFO txtx::svm::deploy_program] [Recovery Instructions] - Please save the following information in case the deployment fails and the account needs to be recovered:
+[2025-11-14--16-06-33 INFO txtx::svm::deploy_program] [Recovery Instructions] - Ephemeral authority public key: 3zysaBUZxaceVfX3hTmi7NRCEKfxkTfsM4nDUmW2Hkn6
+[2025-11-14--16-06-33 INFO txtx::svm::deploy_program] [Recovery Instructions] - Ephemeral authority secret key: [102, 229, 152, 199, 149, 139, 100, 138, 243, 118, 112, 44, 53, 2, 95, 138, 47, 234, 85, 8, 144, 114, 45, 34, 87, 17, 20, 82, 177, 41, 236, 95, 44, 145, 201, 7, 98, 248, 30, 115, 225, 145, 236, 204, 218, 246, 12, 21, 112, 10, 252, 27, 27, 24, 108, 187, 14, 156, 5, 219, 55, 219, 26, 115]
+[2025-11-14--16-06-34 INFO txtx::svm::deploy_program] Account Created - Ephemeral authority account created and funded to write to buffer
+[2025-11-14--16-06-34 INFO txtx::svm::deploy_program] [Recovery Instructions] - Creating program buffer account at pubkey GCdARMVTe3DXrWNJAKxjWcursS4yGQGoRtZaA3sF9uHc
+[2025-11-14--16-06-34 INFO txtx::svm::deploy_program] Account Created - Program buffer account created
+[2025-11-14--16-06-37 INFO txtx::svm::deploy_program] Buffer Ready - Writing to buffer account is complete
+[2025-11-14--16-06-37 INFO txtx::svm::deploy_program] Program Created - Program DDR17KNMbiT9pFnncgeyLeLz6UXSnbBrwvwxzUDwLrV6 has been deployed
+[2025-11-14--16-06-38 INFO txtx::svm::deploy_program] Complete - Ephemeral authority account closed and leftover funds returned to payer
